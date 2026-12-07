@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thiệp cưới Huệ Phương &amp; Quang Tùng · Hải Phòng · 24.12.2026</title>
+<meta name="description" content="Trân trọng kính mời ông bà ngoại, Hai bác Hải Hưng, cô cậu Dũng Hương, anh chị Linh Quý, chị Nhật Linh và Hai em Dương Diệp tới dự bữa cơm thân mật mừng lễ thành hôn của Huệ Phương &amp; Quang Tùng, 11:00 Thứ Năm 24.12.2026 tại Trung tâm tiệc cưới Gia Viên, Hải Phòng.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="vi_VN">
+<meta property="og:title" content="Thiệp cưới Huệ Phương &amp; Quang Tùng · Hải Phòng · 24.12.2026">
+<meta property="og:description" content="Trân trọng kính mời ông bà ngoại, Hai bác Hải Hưng, cô cậu Dũng Hương, anh chị Linh Quý, chị Nhật Linh và Hai em Dương Diệp tới dự bữa cơm thân mật mừng lễ thành hôn của Huệ Phương &amp; Quang Tùng, 11:00 Thứ Năm 24.12.2026 tại Trung tâm tiệc cưới Gia Viên, Hải Phòng.">
+<meta property="og:image" content="https://dofuong.github.io/phuong-tung-haiphong/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<script>
+(function () {
+  var NAME = 'Ông bà ngoại - Hai bác Hải Hưng - cô cậu Dũng Hương - anh chị Linh Quý - chị Nhật Linh và Hai em Dương Diệp';
+  fetch('ban.html').then(function (r) {
+    if (!r.ok) throw new Error('load');
+    return r.text();
+  }).then(function (html) {
+    html = html.replace('<span class="js-guest">Bạn</span>',
+      '<span class="js-guest" style="font-size: 13.5px; line-height: 1.3; display: inline-block">' + NAME + '</span>');
+    html = html.replace(/kính mời bạn tới/g, 'kính mời ông bà ngoại và gia đình tới');
+    document.open();
+    document.write(html);
+    document.close();
+  }).catch(function () {
+    location.replace('ban?name=' + encodeURIComponent(NAME));
+  });
+})();
+</script>
+</head>
+<body></body>
+</html>
